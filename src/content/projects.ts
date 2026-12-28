@@ -304,23 +304,12 @@ export const aiEngineering: Project = {
   ],
 }
 
-// The ML section. Nico's first machine learning project is implementing the
-// Transformer from "Attention Is All You Need". It is still being built, so the
-// entry says only that. The paper is linked on arXiv, not rehosted: its notice
-// only permits reproducing the tables and figures.
-export const mlFirstProject = {
-  title: 'First build: the Transformer, from the paper.',
+// Coming soon: Nico's own agent. Nothing is public yet, so the entry says only
+// what it is for.
+export const personalAgent = {
+  title: 'My own agent. Coming soon.',
   summary:
-    'My first ML project is implementing the model from Attention Is All You Need. It is a work in progress, and the code will show up here once there is something real to point at.',
-  status: { label: 'Work in progress', tone: 'early' } satisfies Status,
-  paper: {
-    title: 'Attention Is All You Need',
-    authors: 'Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser and Polosukhin',
-    venue: 'NIPS 2017 · arXiv:1706.03762',
-    links: [
-      { label: 'Read the paper (PDF)', href: 'https://arxiv.org/pdf/1706.03762v7' },
-      { label: 'arXiv abstract', href: 'https://arxiv.org/abs/1706.03762' },
-    ],
-  },
-  sources: ['AttentionIsAllYouNeed.pdf (arXiv:1706.03762v7, page 1)'],
+    'I am building a personal agent that can track my university progress and my financial status. It will show up here once there is something real to point at.',
+  status: { label: 'Coming soon', tone: 'early' } satisfies Status,
+  sources: ['Nico, 2026-12-28 (in development, no public repository yet)'],
 } as const
